@@ -15,7 +15,7 @@ I'm a high school senior in the San Francisco Bay Area. I like building things t
 
 ## Research
 
-- **Ship tracking data:** I looked for unusual vessel behavior in AIS data under Mr. Arijit Das, Research Faculty at the Naval Postgraduate School. [Preprint on Zenodo](https://doi.org/10.5281/zenodo.23029527) (not peer reviewed)
+- **Ship tracking data:** I worked on spotting unusual vessel behavior in AIS data under Mr. Arijit Das, Research Faculty at the Naval Postgraduate School. My [preprint on Zenodo](https://doi.org/10.5281/zenodo.23029527) tests the method on simulated ships (not peer reviewed) and includes the code.
 - **Campus microgrid:** Research intern on the DERConnect project at UC San Diego. I ran fault scenarios in the simulator and traced problems in the analytics code.
 
 ## Also
