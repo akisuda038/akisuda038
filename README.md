@@ -6,7 +6,7 @@ I'm a high school senior in the San Francisco Bay Area. I like building things t
 
 | Project | What it is |
 |---|---|
-| [HomeHalo](https://github.com/akisuda038/HomeHalo) | Kitchen safety prototype that uses thermal sensing to spot a stove hazard. I moved it from a Raspberry Pi to a Jetson, and from a regular camera to a thermal one, to cut false alarms. |
+| HomeHalo | Kitchen safety prototype that uses thermal sensing to spot a stove hazard. I moved it from a Raspberry Pi to a Jetson, and from a regular camera to a thermal one, to cut false alarms. |
 | [Stove safety simulator](https://github.com/akisuda038/StoveSafetyMonitor2025) | A React screen with simulated heat data that shows the warning logic behind the stove monitor idea. |
 | [FireForecastAI](https://github.com/akisuda038/FireForecastAI) | Wildfire app prototype I built with two teammates for the 2024 Congressional App Challenge. |
 | [SafeRide Guardian](https://github.com/akisuda038/OccupantDetectionandSafetyControlDevice) | Hot-car safety device for children and pets, for the 2025 Congressional App Challenge. |
